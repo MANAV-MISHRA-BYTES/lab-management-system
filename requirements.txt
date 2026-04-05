@@ -1,0 +1,4 @@
+PHP >= 7.4
+MySQL >= 5.7 (MariaDB >= 10.4)
+Apache Web Server (Current XAMPP Version)
+PHP Extensions required: mysqli, session
